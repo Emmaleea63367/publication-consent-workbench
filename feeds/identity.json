@@ -1,0 +1,35 @@
+[
+  {
+    "at": 0,
+    "seen": 0,
+    "kind": "principal",
+    "record": {
+      "issuer": "scholar.north.example",
+      "subject": "p-9",
+      "roster": "north-7"
+    },
+    "cursor": 1
+  },
+  {
+    "at": 1,
+    "seen": 1,
+    "kind": "principal",
+    "record": {
+      "issuer": "scholar.south.example",
+      "subject": "p-9",
+      "roster": "south-8"
+    },
+    "cursor": 2
+  },
+  {
+    "at": 2,
+    "seen": 2,
+    "kind": "principal",
+    "record": {
+      "issuer": "scholar.north.example",
+      "subject": "p-4",
+      "roster": "north-4"
+    },
+    "cursor": 3
+  }
+]

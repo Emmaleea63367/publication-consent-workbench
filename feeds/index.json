@@ -1,0 +1,26 @@
+[
+  {
+    "at": 13,
+    "seen": 13,
+    "kind": "index-status",
+    "record": {
+      "request": "i-1",
+      "edition": "e1",
+      "publication_id": "open-81",
+      "state": "staged"
+    },
+    "cursor": 1
+  },
+  {
+    "at": 51,
+    "seen": 51,
+    "kind": "index-status",
+    "record": {
+      "request": "i-2",
+      "edition": "e2",
+      "publication_id": "open-81",
+      "state": "live"
+    },
+    "cursor": 2
+  }
+]

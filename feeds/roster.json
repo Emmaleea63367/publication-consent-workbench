@@ -1,0 +1,53 @@
+[
+  {
+    "at": 3,
+    "seen": 3,
+    "kind": "claim",
+    "record": {
+      "paper": "beam-8",
+      "slot": "s1",
+      "claim": "cl-1",
+      "person": "north-7",
+      "institution": "north"
+    },
+    "cursor": 1
+  },
+  {
+    "at": 4,
+    "seen": 4,
+    "kind": "claim",
+    "record": {
+      "paper": "beam-8",
+      "slot": "s2",
+      "claim": "cl-2",
+      "person": "south-8",
+      "institution": "south"
+    },
+    "cursor": 2
+  },
+  {
+    "at": 20,
+    "seen": 20,
+    "kind": "withdrawal",
+    "record": {
+      "paper": "beam-8",
+      "slot": "s1",
+      "claim": "cl-1",
+      "recorded_by": "north-editor"
+    },
+    "cursor": 3
+  },
+  {
+    "at": 22,
+    "seen": 22,
+    "kind": "claim",
+    "record": {
+      "paper": "beam-8",
+      "slot": "s1",
+      "claim": "cl-3",
+      "person": "north-4",
+      "institution": "north"
+    },
+    "cursor": 4
+  }
+]

@@ -1,0 +1,70 @@
+[
+  {
+    "at": 5,
+    "seen": 5,
+    "kind": "edition",
+    "record": {
+      "paper": "beam-8",
+      "edition": "e1",
+      "text_digest": "a00c82c67d37ad3884244162502801d2b0b2dd22cbb4f3306560f4d154464708",
+      "slots": [
+        "s1",
+        "s2"
+      ],
+      "display": {
+        "publisher": {
+          "s1": {
+            "name": "白桥",
+            "affiliation": "北桥光学组"
+          },
+          "s2": {
+            "name": "罗杉"
+          }
+        },
+        "index": {
+          "s1": {
+            "name": "白桥"
+          },
+          "s2": {
+            "name": "罗杉"
+          }
+        }
+      }
+    },
+    "cursor": 1
+  },
+  {
+    "at": 23,
+    "seen": 23,
+    "kind": "edition",
+    "record": {
+      "paper": "beam-8",
+      "edition": "e2",
+      "text_digest": "a00c82c67d37ad3884244162502801d2b0b2dd22cbb4f3306560f4d154464708",
+      "slots": [
+        "s1",
+        "s2"
+      ],
+      "display": {
+        "publisher": {
+          "s1": {
+            "name": "林桥",
+            "affiliation": "北桥光学组"
+          },
+          "s2": {
+            "name": "罗杉"
+          }
+        },
+        "index": {
+          "s1": {
+            "name": "林桥"
+          },
+          "s2": {
+            "name": "罗杉"
+          }
+        }
+      }
+    },
+    "cursor": 2
+  }
+]

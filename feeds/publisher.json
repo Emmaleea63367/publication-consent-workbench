@@ -1,0 +1,50 @@
+[
+  {
+    "at": 12,
+    "seen": 12,
+    "kind": "delivery",
+    "record": {
+      "request": "press-1",
+      "edition": "e1",
+      "publication_id": "open-81",
+      "state": "received"
+    },
+    "cursor": 1
+  },
+  {
+    "at": 21,
+    "seen": 21,
+    "kind": "delivery",
+    "record": {
+      "request": "press-1",
+      "edition": "e1",
+      "publication_id": "open-81",
+      "state": "unknown"
+    },
+    "cursor": 2
+  },
+  {
+    "at": 19,
+    "seen": 37,
+    "kind": "delivery",
+    "record": {
+      "request": "press-1",
+      "edition": "e1",
+      "publication_id": "open-81",
+      "state": "live"
+    },
+    "cursor": 3
+  },
+  {
+    "at": 48,
+    "seen": 48,
+    "kind": "delivery",
+    "record": {
+      "request": "press-2",
+      "edition": "e2",
+      "publication_id": "open-81",
+      "state": "live"
+    },
+    "cursor": 4
+  }
+]
